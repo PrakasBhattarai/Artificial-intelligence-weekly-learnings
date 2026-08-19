@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Suprima Rimal/Downloads/diabetes-api/app/mlruns/1/models/m-0a167cb756cd44248d7bce15d2d44772/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.4
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.15.1
+model_id: m-0a167cb756cd44248d7bce15d2d44772
+model_size_bytes: 11893
+model_uuid: m-0a167cb756cd44248d7bce15d2d44772
+prompts: null
+run_id: a7584abdffec442c86b8747aaadedb7a
+utc_time_created: '2026-08-18 23:13:52.550347'
